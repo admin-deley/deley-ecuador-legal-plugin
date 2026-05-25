@@ -1,0 +1,57 @@
+{
+  "name": "deley-ecuador-legal",
+  "version": "0.1.0",
+  "description": "Asistente legal AI para Ecuador. Búsqueda de normativa, jurisprudencia (CN+CC+CNJ), case briefs desde número de juicio y análisis legal con citaciones verificadas. Powered by Deley (deley.io).",
+  "homepage": "https://deley.io/mcp",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Deley",
+    "email": "admin@deley.io",
+    "url": "https://deley.io"
+  },
+  "keywords": [
+    "legal",
+    "law",
+    "ecuador",
+    "ecuadorian-law",
+    "latam",
+    "jurisprudence",
+    "case-brief",
+    "spanish",
+    "abogados",
+    "derecho"
+  ],
+  "mcpServers": {
+    "deley-ecuador-legal": {
+      "url": "https://mcp.deley.io/mcp",
+      "transport": "http",
+      "description": "Servidor MCP de Deley — normativa + jurisprudencia ecuatoriana, case briefs, búsqueda semántica.",
+      "auth": {
+        "type": "api-key",
+        "header": "X-API-Key",
+        "instructions": "Genera tu token en https://deley.io/cuenta/api-keys. Selecciona scopes mcp:search + mcp:case_brief. Pega el token en tu .mcp.json local."
+      }
+    }
+  },
+  "skills": [
+    {
+      "name": "case-brief-juicio",
+      "command": "/deley-ecuador-legal:case-brief-juicio",
+      "description": "Flagship: pegá un número de juicio (eSATJE) y obtené un brief estructurado en 30s con partes, materia, último estado, citas, y próximos pasos."
+    },
+    {
+      "name": "demanda-laboral",
+      "command": "/deley-ecuador-legal:demanda-laboral",
+      "description": "Genera una demanda laboral ecuatoriana siguiendo el Código del Trabajo. Outputs DOCX-ready con citas a artículos relevantes."
+    },
+    {
+      "name": "investigacion-jurisprudencia",
+      "command": "/deley-ecuador-legal:investigacion-jurisprudencia",
+      "description": "Busca jurisprudencia relevante de Corte Nacional, Corte Constitucional y precedentes CNJ. Devuelve top 5 sentencias con análisis."
+    }
+  ],
+  "compat": {
+    "claude-code": ">=1.0.0",
+    "mcp-protocol": "2024-11-05"
+  }
+}

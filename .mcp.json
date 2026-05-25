@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "deley-ecuador-legal": {
+      "type": "http",
+      "url": "https://mcp.deley.io/mcp",
+      "headers": {
+        "X-API-Key": "${DELEY_MCP_API_KEY}",
+        "X-Plugin-Version": "0.1.0"
+      }
+    }
+  }
+}

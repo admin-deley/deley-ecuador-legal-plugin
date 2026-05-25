@@ -1,0 +1,15 @@
+{
+  "name": "deley-ecuador-legal-marketplace",
+  "owner": "admin-deley",
+  "description": "Plugin oficial de Deley para asistencia legal ecuatoriana en Claude Code.",
+  "plugins": [
+    {
+      "name": "deley-ecuador-legal",
+      "source": "github:admin-deley/deley-ecuador-legal-plugin",
+      "ref": "main",
+      "version": "0.1.0",
+      "description": "Asistente legal AI para Ecuador. Búsqueda de normativa, jurisprudencia, case briefs.",
+      "categories": ["legal", "latam", "spanish"]
+    }
+  ]
+}
